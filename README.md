@@ -99,6 +99,26 @@ I am a dedicated Mobile Developer with a solid background in Computer Science, F
 
 ## 📂 Featured Projects
 
+### [Student Management System](https://github.com/hanbugra82/student-management)
+A role-based student management REST API built with Java 21 and Spring Boot.
+
+* **Security:** JWT authentication and role-based authorization with Spring Security.
+* **Academic Management:** Student and teacher records, lessons, terms, schedules, grades, and meetings.
+* **API & Persistence:** PostgreSQL with Spring Data JPA/Hibernate, request validation, pagination, search, and Swagger documentation.
+
+• Java 21 • Spring Boot • Spring Security • PostgreSQL • JPA/Hibernate • JWT • REST APIs • Swagger/OpenAPI
+
+<details>
+<summary>Project details</summary>
+<br>
+
+- Organized into controller, service, repository, entity, and DTO layers.
+- Configurable exam grading weights: midterm 40%, final 60%.
+
+</details>
+
+---
+
 ### [Smart Clinic Management System](https://github.com/hanbugra82/java-database-capstone)
 A full-stack clinic management application built with Java and Spring Boot. The platform provides dedicated workflows for administrators, doctors, and patients to manage doctor profiles, appointments, and prescriptions.
 
@@ -158,44 +178,6 @@ A retail customer feedback dashboard built with Java 21 and Spring Boot. It summ
 - Sentiment labels come from the report. Gemini generates categories and recommendations.
 - Includes a dashboard and JSON endpoints: `/getfeedback` and `/getfeedback/summary`.
 - Gemini integration is optional and configured with the `GEMINI_API_KEY` environment variable.
-
-</details>
-
----
-
-### [Hibernate Hotel Management System](https://github.com/hanbugra82/TechPro-Hibernate-Hotel-Management-System)
-An Object-Relational Mapping (ORM) showcase project managing hotel reservations, rooms, and guest accounts through JPA/Hibernate entity mappings.
-
-* **Entity Mapping:** Configured One-to-One, One-to-Many, and Many-to-Many relationships with cascading operations.
-* **HQL Querying:** Custom queries for availability checks, room status, and occupancy tracking.
-
-• Java • Hibernate ORM • JPA • PostgreSQL • HQL • Session Management
-
-<details>
-<summary>Details of the project</summary>
-<br>
-
-- Configured lazy/eager fetching strategies to manage entity loading and improve database access efficiency.
-- Implemented schema generation and entity mapping validation using Hibernate annotations and configuration.
-
-</details>
-
----
-
-### [JDBC Student Management System](https://github.com/hanbugra82/TechPro-JDBC-Student-Management-System)
-A console-based database management system handling student academic records through direct JDBC operations.
-
-* **Data Access Layer:** Direct SQL execution and transaction handling using JDBC.
-* **Validation Layer:** Applies input validation and uniqueness constraints before persistence.
-
-• Java • JDBC • PostgreSQL • SQL • Clean Architecture
-
-<details>
-<summary>Details of the project</summary>
-<br>
-
-- Implemented full CRUD lifecycle management for student profiles and course enrollments.
-- Used PreparedStatements for parameterized SQL queries and safer database operations.
 
 </details>
 
