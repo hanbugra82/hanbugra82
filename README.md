@@ -200,20 +200,3 @@ A console-based database management system handling student academic records thr
 </details>
 
 ---
-
-### [RPN Calculator](https://github.com/bugra-university/calculatorJAVAFX)
-A desktop application built as a Reverse Polish Notation (RPN) calculator implementing a postfix evaluation stack for complex mathematical workflows.
-
-* **Stack Engine:** Evaluates postfix expressions using stack-based operand management.
-* **GUI Module:** Provides an interactive JavaFX user interface mimicking classic scientific calculators.
-
-• Java • JavaFX • Object-Oriented Programming (OOP) • Data Structures (Stack) • Maven
-
-<details>
-<summary>Details of the project</summary>
-<br>
-
-- Implemented syntax error handling for division by zero and unbalanced operands.
-- Separated UI views (FXML/CSS) from the underlying calculation services.
-
-</details>
