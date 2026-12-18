@@ -99,21 +99,22 @@ I am a dedicated Mobile Developer with a solid background in Computer Science, F
 
 ## 📂 Featured Projects
 
-### [Test Automation Platform](https://github.com/bugra-university/test-automation-platform.git)
-A full-stack test automation management platform developed as a graduation thesis. The platform provides centralized test case design, execution scheduling, and detailed reporting metrics.
+### [Smart Clinic Management System](https://github.com/hanbugra82/java-database-capstone)
+A full-stack clinic management application built with Java and Spring Boot. The platform provides dedicated workflows for administrators, doctors, and patients to manage doctor profiles, appointments, and prescriptions.
 
-* **Core Engine:** Orchestrates automated test suites and integrates execution logs in real time.
-* **Reporting Module:** Delivers comprehensive visual test run summaries, defect metrics, and coverage analytics.
+* **Appointment Management:** Enables patients to browse doctors and manage appointment bookings.
+* **Role-Based Portals:** Provides dedicated workflows for administrators, doctors, and patients.
 
-• Java 17 • Spring Boot • React • PostgreSQL • Selenium WebDriver • JUnit 5 • Docker • RESTful API
+• Java 17 • Spring Boot • Spring MVC • Thymeleaf • JavaScript • PostgreSQL • MongoDB • JWT • Docker Compose
 
 <details>
 <summary>Details of the project</summary>
 <br>
 
-- Automated end-to-end regression workflows with custom reporting.
-- Containerized environment setup using Docker for reproducible test runner pipelines.
-- Multi-browser cross-testing support with decoupled configuration layers.
+- Built with a layered backend using controllers, services, repositories, and models.
+- Includes REST APIs and web pages for clinic management.
+- Uses PostgreSQL for clinic data and MongoDB for prescription documents.
+- Runs the application and databases locally with Docker Compose.
 
 </details>
 
@@ -138,20 +139,25 @@ A cross-platform mobile note-taking application designed for offline-first produ
 
 ---
 
-### [QA Automation Testing Framework](https://github.com/bugra-bootcamps/bugra-techPro171)
-An enterprise-grade test automation suite built to validate end-to-end user journeys, REST API endpoints, and database consistency.
+### [Retail Feedback Insights](https://github.com/hanbugra82/retail-feedback-insights)
 
-* **Web UI Automation:** Implements Page Object Model (POM) for clean, maintainable UI scripts.
-* **API & DB Verification:** Automated REST endpoint validations combined with direct JDBC data checks.
+A retail customer feedback dashboard built with Java 21 and Spring Boot. It summarizes feedback by sentiment, department, and category, while Google Gemini generates comment categories and actionable recommendations.
 
-• Java • Selenium WebDriver • Cucumber (BDD) • JUnit • TestNG • RestAssured • JDBC • Maven
+* **Feedback Analytics:** Displays sentiment, department, and category distributions.
+* **AI-Generated Recommendations:** Uses Gemini to categorize comments and suggest actions for the retail team.
+* **REST API:** Provides JSON endpoints for feedback records and dashboard summaries.
+
+• Java 21 • Spring Boot • Spring MVC • Thymeleaf • JavaScript • Bootstrap • Chart.js • Google Gemini API • Maven
 
 <details>
 <summary>Details of the project</summary>
 <br>
 
-- Data-driven and behavior-driven testing (BDD) with Gherkin feature files.
-- Automated generation of HTML execution reports and screenshot capture on failure.
+- Built with a layered backend using controllers, services, and models.
+- Reads feedback from `sentiment_feedback_output.txt`; no database is required.
+- Sentiment labels come from the report. Gemini generates categories and recommendations.
+- Includes a dashboard and JSON endpoints: `/getfeedback` and `/getfeedback/summary`.
+- Gemini integration is optional and configured with the `GEMINI_API_KEY` environment variable.
 
 </details>
 
