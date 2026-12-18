@@ -102,18 +102,20 @@ I am a dedicated Mobile Developer with a solid background in Computer Science, F
 ### [Student Management System](https://github.com/hanbugra82/student-management)
 A role-based student management REST API built with Java 21 and Spring Boot.
 
-* **Security:** JWT authentication and role-based authorization with Spring Security.
-* **Academic Management:** Student and teacher records, lessons, terms, schedules, grades, and meetings.
-* **API & Persistence:** PostgreSQL with Spring Data JPA/Hibernate, request validation, pagination, search, and Swagger documentation.
+* **Academic Management:** Manage students, teachers, lessons, academic terms, schedules, grades, and meetings.
+* **Role-Based Access:** Secure endpoints for admins, managers, teachers, and students using Spring Security and JWT.
+* **API & Data:** PostgreSQL persistence, request validation, pagination, search, and Swagger/OpenAPI documentation.
 
-• Java 21 • Spring Boot • Spring Security • PostgreSQL • JPA/Hibernate • JWT • REST APIs • Swagger/OpenAPI
+• Java 21 • Spring Boot • Spring Security • JWT • PostgreSQL • Spring Data JPA • REST APIs
 
 <details>
 <summary>Project details</summary>
 <br>
 
-- Organized into controller, service, repository, entity, and DTO layers.
-- Configurable exam grading weights: midterm 40%, final 60%.
+- Manage user accounts, student enrollment, teacher assignments, and advisor relationships.
+- Provide role-specific access to schedules, student records, and teacher-student meetings.
+- Expose REST endpoints for contact messages, including search and pagination.
+- Map API requests and responses with DTOs and MapStruct.
 
 </details>
 
